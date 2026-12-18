@@ -1,5 +1,5 @@
-Доброго времени, путник 👋<br>
+Доброго времени 👋<br>
 Я @TheShadowAngel, а это мои проекты 🙂
 <hr>
-Good day, researcher👋<br>
+Good day 👋<br>
 I’m @TheShadowAngel, and these are my projects 🙂<br>
