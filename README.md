@@ -1,6 +1,5 @@
-- 👋 Hi, I’m @TheShadowAngel<br>
-It is my progect store.
-<!---
-TheShadowAngel/TheShadowAngel is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Доброго времени, путник 👋<br>
+Я @TheShadowAngel, а это мои проекты 🙂
+<hr>
+Good day, researcher👋<br>
+I’m @TheShadowAngel, and these are my projects 🙂<br>
